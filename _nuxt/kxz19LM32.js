@@ -1,0 +1,1 @@
+import{h as i}from"./CWTYFzBy.js";import{ai as e}from"./DDglBZDe.js";var o=i("favToken",()=>{const i=e({prefix:"favToken",defaultFixedWidth:300});return{...i,visible:i.visible,favTokenBoundingRect:i.boundingRect}});export{o as t};
