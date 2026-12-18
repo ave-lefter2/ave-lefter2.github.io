@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{f as a}from"./Cp4C9au7.js";import{B as s,E as t,Ht as r,P as o,tt as m,w as e,wt as p}from"./C8gzw2uc.js";import{t as i}from"./DpSNhK1_.js";import{o as f}from"./CoyIWi5T.js";s(),p();var n=o({__name:"[id]",setup(s){const o=a(),p=e(()=>String(o.params.platform||"").toLowerCase()),n=e(()=>f(p.value)?String(o.params.id||""):"");return(a,s)=>(m(),t(i,{type:r(f)(r(p))?r(p):"gmgn",hkey:r(n)},null,8,["type","hkey"]))}});export{n as default};

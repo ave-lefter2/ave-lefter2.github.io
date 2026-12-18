@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{f as s}from"./Cp4C9au7.js";import{B as a,E as t,Ht as o,P as r,tt as e,w as m,wt as d}from"./C8gzw2uc.js";import{t as p}from"./Bq5giYfP.js";a(),d();var c=r({__name:"[code]",setup(a){const r=s(),d=m(()=>String(r.params.code||""));return(s,a)=>(e(),t(p,{code:o(d)},null,8,["code"]))}});export{c as default};

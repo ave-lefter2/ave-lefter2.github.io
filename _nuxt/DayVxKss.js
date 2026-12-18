@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{f as s}from"./Cp4C9au7.js";import{B as a,E as t,Ht as r,P as e,tt as m,w as o,wt as p}from"./C8gzw2uc.js";import{t as f}from"./DpSNhK1_.js";a(),p();var n=e({__name:"[key]",setup(a){const e=s(),p=o(()=>String(e.params.key||""));return(s,a)=>(m(),t(f,{type:"x",hkey:r(p)},null,8,["hkey"]))}});export{n as default};
